@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="Hotels.xsd">
+    
+    <Hotel Rating="4.5">
+        <Name>Royal Hawaiian Hotel</Name>
+        <Phone>808-923-7311</Phone>
+        <Address NearestAirport="Honolulu International Airport">
+            <Number>2259</Number>
+            <Street>Kalakaua Avenue</Street>
+            <City>Honolulu</City>
+            <State>HI</State>
+            <Zip>96815</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.7">
+        <Name>Halekulani</Name>
+        <Phone>808-923-2311</Phone>
+        <Phone>800-367-2343</Phone>
+        <Address NearestAirport="Honolulu International Airport">
+            <Number>2199</Number>
+            <Street>Kalia Road</Street>
+            <City>Honolulu</City>
+            <State>HI</State>
+            <Zip>96815</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.6">
+        <Name>Four Seasons Resort Maui at Wailea</Name>
+        <Phone>808-874-8000</Phone>
+        <Phone>800-334-6284</Phone>
+        <Address NearestAirport="Kahului Airport">
+            <Number>3900</Number>
+            <Street>Wailea Alanui Drive</Street>
+            <City>Wailea</City>
+            <State>HI</State>
+            <Zip>96753</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.8">
+        <Name>Grand Wailea Resort</Name>
+        <Phone>808-875-1234</Phone>
+        <Phone>800-888-6100</Phone>
+        <Address NearestAirport="Kahului Airport">
+            <Number>3850</Number>
+            <Street>Wailea Alanui Drive</Street>
+            <City>Wailea</City>
+            <State>HI</State>
+            <Zip>96753</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.4">
+        <Name>Fairmont Orchid</Name>
+        <Phone>808-885-2000</Phone>
+        <Phone>866-540-4474</Phone>
+        <Address NearestAirport="Kona International Airport">
+            <Number>1</Number>
+            <Street>North Kaniku Drive</Street>
+            <City>Kohala Coast</City>
+            <State>HI</State>
+            <Zip>96743</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.6">
+        <Name>Mauna Kea Beach Hotel</Name>
+        <Phone>808-882-7222</Phone>
+        <Phone>866-977-4589</Phone>
+        <Address NearestAirport="Kona International Airport">
+            <Number>62-100</Number>
+            <Street>Mauna Kea Beach Drive</Street>
+            <City>Kamuela</City>
+            <State>HI</State>
+            <Zip>96743</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.5">
+        <Name>The Westin Maui Resort and Spa</Name>
+        <Phone>808-667-2525</Phone>
+        <Phone>866-716-8109</Phone>
+        <Address NearestAirport="Kahului Airport">
+            <Number>2365</Number>
+            <Street>Kaanapali Parkway</Street>
+            <City>Lahaina</City>
+            <State>HI</State>
+            <Zip>96761</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.3">
+        <Name>Hilton Hawaiian Village Waikiki Beach Resort</Name>
+        <Phone>808-949-4321</Phone>
+        <Phone>800-445-8667</Phone>
+        <Address NearestAirport="Honolulu International Airport">
+            <Number>2005</Number>
+            <Street>Kalia Road</Street>
+            <City>Honolulu</City>
+            <State>HI</State>
+            <Zip>96815</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.7">
+        <Name>Montage Kapalua Bay</Name>
+        <Phone>808-662-6600</Phone>
+        <Phone>888-860-7198</Phone>
+        <Address NearestAirport="Kahului Airport">
+            <Number>1</Number>
+            <Street>Bay Drive</Street>
+            <City>Lahaina</City>
+            <State>HI</State>
+            <Zip>96761</Zip>
+        </Address>
+    </Hotel>
+    
+    <Hotel Rating="4.5">
+        <Name>Turtle Bay Resort</Name>
+        <Phone>808-293-6000</Phone>
+        <Phone>800-203-3650</Phone>
+        <Address NearestAirport="Honolulu International Airport">
+            <Number>57-091</Number>
+            <Street>Kamehameha Highway</Street>
+            <City>Kahuku</City>
+            <State>HI</State>
+            <Zip>96731</Zip>
+        </Address>
+    </Hotel>
+
+    <Hotel Rating="4.2">
+        <Name>Westin</Name>
+        <Phone>480-968-8885</Phone>
+        <Phone>800-937-8461</Phone>
+        <Address NearestAirport="Sky Harbor">
+            <Number>11</Number>
+            <Street>E. 7th Street</Street>
+            <City>Tempe</City>
+            <State>AZ</State>
+            <Zip>85281</Zip>
+        </Address>
+    </Hotel>
+</Hotel>
